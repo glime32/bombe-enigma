@@ -30,6 +30,8 @@ BLESP OURLA SORTI EPREV UEAVA NTLAU BECON FIRME RLARE CEPTI ONDEC EMESS AGE
 
 ## Utilisation
 
+**Télécharger :** [dernière version](https://github.com/glime32/bombe-enigma/releases/latest), prêt à servir.
+
 ```sh
 pip install numpy                     # seule dépendance
 python3 bombe.py demo                 # réglage secret au hasard, chiffrement, attaque

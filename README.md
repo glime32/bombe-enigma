@@ -32,6 +32,8 @@ BLESP OURLA SORTI EPREV UEAVA NTLAU BECON FIRME RLARE CEPTI ONDEC EMESS AGE
 
 ## Usage
 
+**Download:** [latest release](https://github.com/glime32/bombe-enigma/releases/latest), ready to use.
+
 `chiffrer` = encrypt, `attaquer` = attack, `anneaux` = rings, `fiches` = plugboard.
 
 ```sh
