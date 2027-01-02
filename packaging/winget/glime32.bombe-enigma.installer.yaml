@@ -1,0 +1,13 @@
+PackageIdentifier: glime32.bombe-enigma
+PackageVersion: 1.0.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: bombe-enigma.exe
+  PortableCommandAlias: bombe-enigma
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/glime32/bombe-enigma/releases/download/v1.0.1/bombe-enigma-1.0.1-windows-x86_64.zip
+  InstallerSha256: 3D232B1F6B94CAD7C535FC2FFA76B3F70CCC529BE5E0077B677F83C8ADCD844D
+ManifestType: installer
+ManifestVersion: 1.10.0

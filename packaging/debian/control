@@ -1,0 +1,14 @@
+Source: bombe-enigma
+Section: games
+Priority: optional
+Maintainer: glime32 <205535516+glime32@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), dh-python, pybuild-plugin-pyproject, python3-all, python3-setuptools, python3-numpy
+Standards-Version: 4.7.0
+Homepage: https://github.com/glime32/bombe-enigma
+
+Package: bombe-enigma
+Architecture: all
+Depends: ${python3:Depends}, ${misc:Depends}, python3-numpy
+Description: Enigma and the Turing-Welchman bombe that broke it
+ An Enigma machine and the Turing-Welchman bombe, in Python with numpy. From a
+ guessed word, it finds the rotors, rings and plugboard of a message.

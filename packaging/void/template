@@ -1,0 +1,22 @@
+# Template file for 'bombe-enigma'
+pkgname=bombe-enigma
+version=1.0.1
+revision=1
+build_style=python3-pep517
+hostmakedepends="python3-setuptools python3-wheel"
+depends="python3 python3-numpy"
+checkdepends="python3-numpy"
+short_desc="Enigma and the Turing-Welchman bombe that broke it"
+maintainer="glime32 <205535516+glime32@users.noreply.github.com>"
+license="MIT"
+homepage="https://github.com/glime32/bombe-enigma"
+distfiles="https://github.com/glime32/bombe-enigma/releases/download/v${version}/bombe-enigma-${version}.tar.gz"
+checksum=537bbab6e2dbb33972ffe181925ea8e59ccd366a98082ace733b87af45baba00
+
+do_check() {
+	python3 tests.py
+}
+
+post_install() {
+	vlicense LICENSE
+}

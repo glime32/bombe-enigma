@@ -1,0 +1,16 @@
+PackageIdentifier: glime32.bombe-enigma
+PackageVersion: 1.0.1
+PackageLocale: en-US
+Publisher: glime32
+PublisherUrl: https://github.com/glime32
+PackageName: bombe-enigma
+PackageUrl: https://github.com/glime32/bombe-enigma
+License: MIT
+LicenseUrl: https://github.com/glime32/bombe-enigma/blob/main/LICENSE
+ShortDescription: Enigma and the Turing-Welchman bombe that broke it
+Tags:
+- enigma
+- cryptography
+- history
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0

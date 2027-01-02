@@ -1,0 +1,21 @@
+{
+    "version": "1.0.1",
+    "description": "Enigma and the Turing-Welchman bombe that broke it",
+    "homepage": "https://github.com/glime32/bombe-enigma",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/glime32/bombe-enigma/releases/download/v1.0.1/bombe-enigma-1.0.1-windows-x86_64.zip",
+            "hash": "3d232b1f6b94cad7c535fc2ffa76b3f70ccc529be5e0077b677f83c8adcd844d"
+        }
+    },
+    "bin": "bombe-enigma.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/glime32/bombe-enigma/releases/download/v$version/bombe-enigma-$version-windows-x86_64.zip"
+            }
+        }
+    }
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>bombe-enigma</id>
+    <version>1.0.1</version>
+    <title>bombe-enigma</title>
+    <authors>glime32</authors>
+    <owners>glime32</owners>
+    <projectUrl>https://github.com/glime32/bombe-enigma</projectUrl>
+    <projectSourceUrl>https://github.com/glime32/bombe-enigma</projectSourceUrl>
+    <licenseUrl>https://github.com/glime32/bombe-enigma/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Enigma and the Turing-Welchman bombe that broke it</summary>
+    <description>An Enigma machine and the Turing-Welchman bombe. From a guessed word, it finds the rotors, rings and plugboard of a message.</description>
+    <tags>enigma cryptography history cli</tags>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

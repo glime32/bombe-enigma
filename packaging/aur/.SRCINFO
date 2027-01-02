@@ -1,0 +1,17 @@
+pkgbase = bombe-enigma
+	pkgdesc = Enigma and the Turing-Welchman bombe that broke it
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/glime32/bombe-enigma
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-numpy
+	source = https://github.com/glime32/bombe-enigma/releases/download/v1.0.1/bombe-enigma-1.0.1.tar.gz
+	sha256sums = 537bbab6e2dbb33972ffe181925ea8e59ccd366a98082ace733b87af45baba00
+
+pkgname = bombe-enigma

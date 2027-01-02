@@ -1,0 +1,28 @@
+name: bombe-enigma
+base: core24
+version: "1.0.1"
+summary: Enigma and the Turing-Welchman bombe that broke it
+description: |
+  An Enigma machine and the Turing-Welchman bombe, in Python with numpy. From a
+  guessed word, it finds the rotors, rings and plugboard of a message.
+license: MIT
+website: https://github.com/glime32/bombe-enigma
+source-code: https://github.com/glime32/bombe-enigma
+grade: stable
+confinement: strict
+
+platforms:
+  amd64:
+  arm64:
+
+apps:
+  bombe-enigma:
+    command: bin/bombe-enigma
+    plugs:
+      - home
+
+parts:
+  bombe-enigma:
+    plugin: python
+    source: https://github.com/glime32/bombe-enigma/releases/download/v1.0.1/bombe-enigma-1.0.1.tar.gz
+    source-checksum: sha256/537bbab6e2dbb33972ffe181925ea8e59ccd366a98082ace733b87af45baba00
