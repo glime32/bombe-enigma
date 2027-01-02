@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bombe-enigma"
+version = "1.0.1"
+description = "Enigma and the Turing-Welchman bombe that broke it, in Python with numpy"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "glime32" }]
+keywords = ["enigma", "bombe", "cryptanalysis", "turing", "history"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+]
+dependencies = ["numpy>=1.23"]
+
+[project.urls]
+Homepage = "https://github.com/glime32/bombe-enigma"
+
+[project.scripts]
+bombe-enigma = "bombe_enigma.bombe:main"
+
+[tool.setuptools]
+packages = ["bombe_enigma"]
+package-dir = { bombe_enigma = "." }
+package-data = { bombe_enigma = ["corpus.txt"] }

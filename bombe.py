@@ -14,6 +14,7 @@ et le tableau de connexions.
 import argparse
 import functools
 import itertools
+import multiprocessing
 import os
 import random
 import sys
@@ -463,7 +464,10 @@ def attaque(chiffre_txt, crib_txt, k, langue, rotors=("I", "II", "III", "IV", "V
               f"{len(ordres)} ordres de rotors × 17 576 positions × {len(crib)} instants de pas")
     t0 = time.time()
     arrets = []
-    with ProcessPoolExecutor(max_workers=processus or os.cpu_count()) as pool:
+    coeurs = processus or os.cpu_count()
+    if sys.platform == "win32":
+        coeurs = min(coeurs, 61)  # limite de Windows
+    with ProcessPoolExecutor(max_workers=coeurs) as pool:
         for n_fait, res in enumerate(pool.map(bombe_un_ordre, [(o, "B", aretes, len(crib)) for o in ordres]), 1):
             arrets += res
             if bavard:
@@ -609,4 +613,5 @@ def main():
 
 
 if __name__ == "__main__":
+    multiprocessing.freeze_support()  # pour l'exécutable Windows
     sys.exit(main())

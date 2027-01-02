@@ -41,6 +41,8 @@ python3 bombe.py attaquer --crib BULLETINMETEO message.txt
 python3 tests.py                      # 10 vérifications en une seconde
 ```
 
+Pour avoir plutôt une commande `bombe-enigma` : `pipx install https://github.com/glime32/bombe-enigma/releases/download/v1.0.1/bombe-enigma-1.0.1.tar.gz`. Sous Windows, la release contient `bombe-enigma.exe`, qui se passe de Python : `bombe-enigma.exe demo`.
+
 Chiffrer et déchiffrer sont la même opération (Enigma est une involution). La machine est vérifiée sur les cas connus : `AAAAA` avec les rotors I-II-III en position AAA donne `BDZGO`, et la séquence `ADU → ADV → AEW → BFX` montre le célèbre « double pas » du rotor du milieu. `tests.py` déchiffre aussi un vrai message allemand de 1941 (opération Barbarossa), puis fait tourner la bombe sur un seul ordre de rotors et 1 500 positions pour vérifier qu'elle s'arrête au bon endroit.
 
 ## La machine
