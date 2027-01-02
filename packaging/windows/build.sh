@@ -7,5 +7,5 @@ export WINEPREFIX="${WINEPREFIX:-$d/prefix}" WINEDEBUG=-all WINEDLLOVERRIDES="ms
 export PYTHONHASHSEED=1 SOURCE_DATE_EPOCH=315532800
 unset DISPLAY WAYLAND_DISPLAY
 wine "$d/tools/python.exe" -m PyInstaller --noconfirm --clean --onefile --name bombe-enigma \
-    --add-data "corpus.txt;." --distpath dist --workpath build --specpath build \
+    --add-data "../corpus.txt;." --distpath dist --workpath build --specpath build \
     --log-level WARN bombe.py
